@@ -18,7 +18,7 @@ scholar: https://scholar.google.com/citations?user=YdzTmWUAAAAJ
 orcid: https://orcid.org/0009-0009-7276-9525
 
 cv:                # put the PDF in assets/ and write its path, e.g. /assets/cv.pdf
-photo:             # same, e.g. /assets/photo.jpg (square, at least 450 x 450 px)
+photo: /assets/img/photo.jpg   # square, ideally at least 450 x 450 px
 initials: CP       # shown in the circle as long as there is no photo
 
 # How your name is written in author lists. It is shown in bold there.
