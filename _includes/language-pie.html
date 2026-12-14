@@ -1,0 +1,24 @@
+{% comment %} Pie chart of languages. Shares are percentages that add up to 100. {% endcomment %}
+<div class="pie">
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    {% assign total = 0 %}
+    {% for language in include.languages %}
+    <circle class="lang-{{ language.name | downcase }}" cx="50" cy="50" r="25" pathLength="100" stroke-dasharray="{{ language.share }} 100" stroke-dashoffset="-{{ total }}" transform="rotate(-90 50 50)"/>
+    {% assign total = total | plus: language.share %}
+    {% endfor %}
+    {% if include.languages.size > 1 %}
+    {% assign total = 0 %}
+    {% for language in include.languages %}
+    <line x1="50" y1="50" x2="50" y2="-1" transform="rotate({{ total | times: 3.6 }} 50 50)"/>
+    {% assign total = total | plus: language.share %}
+    {% endfor %}
+    {% endif %}
+  </svg>
+  <ul aria-label="Share of the code by language">
+    {% assign total = 0 %}
+    {% for language in include.languages %}
+    <li style="--middle: {{ language.share | divided_by: 2.0 | plus: total }}">{{ language.name }} <span>{{ language.share }}%</span></li>
+    {% assign total = total | plus: language.share %}
+    {% endfor %}
+  </ul>
+</div>

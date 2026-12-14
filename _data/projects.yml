@@ -1,21 +1,64 @@
-# Strongest first. `points` (a bullet list), `result` and `links` are optional.
+# Every project is on the Projects page, in this order.
+# Optional there: `points` (a bullet list), `result`, `links` and `figure`.
+# A figure needs its width and height in pixels, so that the page does not jump while loading.
+#
+# recent: true also gives the project a card on the home page, which uses:
+#   card_title  a short title
+#   card_image  a banner, 760 x 290 px
+#   summary     one or two sentences
+#   keywords    three or four
+#   languages   share of the code in %, largest first. The shares must add up to 100.
+#               Colours exist for Python, Julia, Bash, JS, CSS and HTML. To add a language,
+#               give it a colour in assets/css/main.css.
 
 - title: "Where to build charging stations for electric trucks"
+  id: charging-stations
+  recent: true
+  card_title: "Charging station location"
+  card_image: /assets/img/charging-stations-card.webp
+  summary: >-
+    Where and when to build truck chargers across Norway, when future demand and grid capacity
+    are uncertain.
+  keywords: ["Stochastic programming", "Decomposition", "Facility location"]
+  languages:
+    - {name: Julia, share: 80}
+    - {name: Python, share: 11}
+    - {name: Bash, share: 9}
   problem: >-
     Charging operators have to decide where and when to build truck chargers without knowing
     how many electric trucks will come, or how much power the grid will be able to deliver.
   approach: >-
-    I formulated a nationwide investment model for Norway, using real candidate sites from the
-    charging operator Uno-X. A decomposition method solves cases that are too large for the
-    direct formulation.
+    I formulated a nationwide investment model for Norway, using real candidate sites from a
+    charging operator. A decomposition method solves cases that are too large for the direct
+    formulation.
   result: >-
     A small core of stations is worth building in every scenario, and extra budget quickly
     brings less benefit. Grid capacity is the main bottleneck.
+  figure:
+    src: /assets/img/charging-stations.webp
+    width: 1100
+    height: 1507
+    alt: "Map of southern Norway with charging stations along the main roads, coloured by the year they are built."
+    caption: >-
+      Stations chosen by the model in southern Norway. Colours show the year a station is built,
+      numbers the chargers installed in 2025–2027, and red lines the truck flows. Black stations
+      were already planned. Figure from the preprint.
   tools: ["Julia, JuMP", "Gurobi"]
   links:
     - {label: "Preprint", url: "https://arxiv.org/abs/2603.01782"}
 
 - title: "Planning the day of an electric truck driver"
+  id: electric-truck-driver
+  recent: true
+  card_title: "Electric truck driver scheduling"
+  card_image: /assets/img/electric-truck-driver-card.webp
+  summary: >-
+    When a driver should charge, rest and drive if travel times are uncertain. Re-planning at
+    every stop comes within 2–5% of perfect hindsight.
+  keywords: ["Simulation", "Optimization", "Machine learning"]
+  languages:
+    - {name: Python, share: 98}
+    - {name: Bash, share: 2}
   problem: >-
     An electric truck can charge while its driver takes a mandatory break, which saves time.
     But when traffic is unpredictable, breaks, charging stops and delivery times stop lining up.
@@ -28,11 +71,66 @@
     Plans based on average travel times failed in almost all runs. Re-planning at every stop came
     within 2–5% of a plan made with perfect hindsight. Charger power matters more than the number
     of stations.
+  figure:
+    src: /assets/img/electric-truck-driver.webp
+    width: 1800
+    height: 950
+    alt: "Schedule of a truck and its driver over 26 hours, with the battery level and the driving time."
+    caption: >-
+      A schedule for a 950 km route with three customers. The truck charges while the driver takes
+      a break. SOC is the battery level, and HoS the driving time counted by the EU rules. Figure
+      from the preprint.
   tools: ["Python, PyTorch", "Pyomo, Gurobi", "Discrete-event simulation"]
   links:
     - {label: "Preprint", url: "https://arxiv.org/abs/2612.18310"}
 
+- title: "Planning the energy system for an uncertain future"
+  id: long-term-uncertainty
+  recent: true
+  card_title: "Long-term uncertainty in energy"
+  card_image: /assets/img/long-term-uncertainty-card.webp
+  summary: >-
+    Condenses 64 possible futures of the Norwegian energy system into 5–20 representative ones,
+    with near-identical decisions.
+  keywords: ["Stochastic programming", "Scenario reduction", "Clustering"]
+  languages:
+    - {name: Python, share: 100}
+  problem: >-
+    Energy investments last for decades, while prices, policy and demand are hard to predict.
+    Planning for many possible futures at once makes a national energy model very slow to solve.
+  approach: >-
+    I developed a method that groups the futures that lead to similar decisions, and keeps one
+    representative of each group. It condenses 64 long-term scenarios into 5–20. Parts of the
+    problem are also solved in parallel.
+  result: "Computation time fell by up to 70% with near-identical decisions."
+  figure:
+    src: /assets/img/long-term-uncertainty.webp
+    width: 896
+    height: 426
+    alt: "Two decision trees. The first has four scenarios after 2030, the second keeps two of them."
+    caption: >-
+      The idea with four scenarios. On the left, the plan accounts for all of them. On the right,
+      similar scenarios are grouped and one of each group is kept.
+  tools: ["Python, Pyomo", "TIMES (VEDA), GAMS"]
+
+- title: "Linking national transport and energy models"
+  id: transport-and-energy
+  problem: >-
+    Norway's freight and energy models come from different institutions, although electric trucks
+    affect both systems.
+  approach: >-
+    I harmonized the data and assumptions of the two models, and connected them so that they
+    exchange information until their results are stable.
+  result: >-
+    A single exchange of information, which is common practice, is not enough. In the linked
+    models, electric trucks, rather than a shift to rail or sea, drive the decarbonization of
+    freight.
+  tools: ["Python, Pyomo", "TIMES (VEDA), GAMS"]
+  links:
+    - {label: "Article", url: "https://doi.org/10.1016/j.trd.2025.105114"}
+
 - title: "Managing 20 million tonnes of tunnel rock"
+  id: tunnel-rock
   problem: >-
     Excavating the Lyon–Turin base tunnel means moving about 20 million tonnes of material. If the
     storage areas fill up, excavation has to stop.
@@ -46,22 +144,20 @@
     journal Travaux and was a finalist for the Jean Goguel prize in 2022.
   tools: ["Python", "Monte-Carlo simulation"]
 
-- title: "Planning national transport and energy together"
-  problem: >-
-    Norway's freight and energy models come from different institutions, although electric trucks
-    affect both systems. Adding long-term uncertainty also makes such models slow to solve.
-  approach: >-
-    I connected the two models so that they exchange information until their results are stable. I
-    also developed a method that condenses 64 long-term scenarios into 5–20 representative ones,
-    and solved parts of the problem in parallel.
-  result: >-
-    Computation time fell by up to 70% with near-identical decisions. In the linked models,
-    electric trucks, rather than a shift to rail or sea, drive the decarbonization of freight.
-  tools: ["Python, Pyomo", "TIMES (VEDA), GAMS"]
-  links:
-    - {label: "Article", url: "https://doi.org/10.1016/j.trd.2025.105114"}
-
 - title: "Dahu Trails, a web app for outdoor activities"
+  id: dahu-trails
+  recent: true
+  card_title: "Dahu Trails"
+  card_image: /assets/img/dahu-trails-card.webp
+  summary: >-
+    A web app that puts all your Strava activities on one map, charts your training and helps you
+    plan the next trip.
+  keywords: ["Web app", "Interactive maps", "Strava API"]
+  languages:
+    - {name: JS, share: 48}
+    - {name: Python, share: 25}
+    - {name: CSS, share: 17}
+    - {name: HTML, share: 10}
   problem: >-
     A personal project for people who record everything on Strava. Dahu Trails puts all their
     activities on one interactive map and helps them plan the next trip.
@@ -75,4 +171,10 @@
     Strava API with live progress, simplifies tracks on the server so that the map loads quickly,
     and uses edit locks and version checks so that two people cannot overwrite each other's work.
     The app runs in production. Its code is private.
-  tools: ["Python, Django", "JavaScript, Mapbox GL JS", "pandas, Plotly"]
+  figure:
+    src: /assets/img/dahu-trails.webp
+    width: 484
+    height: 497
+    small: true
+    alt: "Dahu Trails logo, a mountain goat in an orange badge."
+  tools: ["Python, Django", "JavaScript", "Mapbox GL JS", "pandas, Plotly"]

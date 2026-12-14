@@ -1,8 +1,7 @@
 # Most recent first: the site keeps the order of this file.
 #
 # type      journal, preprint, professional, thesis or conference.
-#           Any other value is not displayed. The headings are set in publications.html.
-# selected  true shows the paper on the home page as well (two or three is enough).
+#           Any other value is not displayed. The headings are set at the top of index.html.
 # takeaway  one sentence a non-researcher understands. Optional.
 # links     any number of entries, or none.
 # venue     leave it out for a paper that is not published yet.
@@ -14,7 +13,6 @@
   venue: "Preprint, arXiv:2612.18310"
   year: 2026
   type: preprint
-  selected: true
   takeaway: "With the charging network the EU targets for 2030, long routes take about 10% longer with an electric truck than with diesel. More powerful chargers bring that below 5%."
   links:
     - {label: "arXiv", url: "https://arxiv.org/abs/2612.18310"}
@@ -24,7 +22,6 @@
   venue: "Preprint, arXiv:2603.01782"
   year: 2026
   type: preprint
-  selected: true
   takeaway: "A small core of charging stations is worth building whatever the future brings, and limited grid capacity favours many spread-out stations over a few large ones."
   links:
     - {label: "arXiv", url: "https://arxiv.org/abs/2603.01782"}
@@ -34,7 +31,6 @@
   venue: "Transportation Research Part D: Transport and Environment, 150, 105114"
   year: 2026
   type: journal
-  selected: true
   takeaway: "Planning freight and energy together gives very different results from planning them apart, and a single exchange of data between the two models is not enough."
   links:
     - {label: "DOI", url: "https://doi.org/10.1016/j.trd.2025.105114"}
@@ -70,6 +66,7 @@
   venue: "PhD thesis, Norwegian University of Science and Technology (NTNU)"
   year: "Expected 2027"
   type: thesis
+  takeaway: "Follows the electrification of road freight across three levels of decision: national planning over decades, charging infrastructure over years, and truck operations over hours to days."
 
 - title: "Locating charging stations for battery-electric heavy-duty vehicles"
   authors: "T. G. Holen, T. H. de Lange, P. Levin, C. Pagnier, P. Schütz"

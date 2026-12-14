@@ -1,37 +1,30 @@
 ---
 layout: default
+publication_groups:
+  - {type: journal, heading: Journal articles}
+  - {type: preprint, heading: Preprints and submitted manuscripts}
+  - {type: thesis, heading: PhD thesis}
+  - {type: professional, heading: Reports and professional publications}
+  - {type: conference, heading: Conference presentations}
 ---
 {% assign profile = site.data.profile %}
-<section class="hero">
-  <div>
-    <h1>{{ site.title }}</h1>
-    <p class="headline">{{ profile.headline }}</p>
-    <p class="pitch">{{ profile.pitch }}</p>
-    {% if profile.availability %}<p class="availability">{{ profile.availability }}</p>{% endif %}
-    {% include profile-links.html %}
-  </div>
-  {% if profile.photo %}<img src="{{ profile.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="200" height="200">{% endif %}
-</section>
-
 <section id="projects">
-  <h2>Selected projects</h2>
-  {% for project in site.data.projects %}
-  <article class="row">
-    <div class="row-label">
-      {% if project.tools %}<ul class="tools">{% for tool in project.tools %}<li>{{ tool }}</li>{% endfor %}</ul>{% endif %}
-    </div>
-    <div class="row-body">
-      <h3>{{ project.title }}</h3>
-      <p>{{ project.problem }}</p>
-      {% if project.points %}<ul>{% for point in project.points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}
-      <p>{{ project.approach }}</p>
-      {% if project.result %}<p class="result"><strong>Result:</strong> {{ project.result }}</p>{% endif %}
-      {% if project.links %}
-      <p class="links">{% for link in project.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
-      {% endif %}
-    </div>
-  </article>
-  {% endfor %}
+  <div class="section-head">
+    <h2>Recent projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  </div>
+  <div class="cards">
+    {% assign recent = site.data.projects | where: "recent", true %}
+    {% for project in recent %}
+    <article class="card">
+      {% if project.card_image %}<img src="{{ project.card_image | relative_url }}" alt="" width="760" height="290">{% endif %}
+      <h3><a href="{{ '/projects/' | relative_url }}#{{ project.id }}">{{ project.card_title }}</a></h3>
+      <p>{{ project.summary }}</p>
+      <ul class="keywords">{% for keyword in project.keywords %}<li>{{ keyword }}</li>{% endfor %}</ul>
+      {% if project.languages %}{% include language-pie.html languages=project.languages %}{% endif %}
+    </article>
+    {% endfor %}
+  </div>
 </section>
 
 <section id="experience">
@@ -43,7 +36,7 @@ layout: default
       <div class="row-body">
         <h3>{{ item.role }}</h3>
         <p class="meta">{{ item.organisation }}</p>
-        {% if item.points %}<ul>{% for point in item.points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}
+        {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
       </div>
     </article>
     {% endfor %}
@@ -63,8 +56,31 @@ layout: default
 </section>
 
 <section id="publications">
-  <h2>Selected publications</h2>
-  {% assign selected = site.data.publications | where: "selected", true %}
-  {% for pub in selected %}{% include publication.html pub=pub %}{% endfor %}
-  <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+  <div class="section-head">
+    <h2>Publications</h2>
+    <p class="links">
+      {% if profile.scholar %}<a href="{{ profile.scholar }}">Google Scholar</a>{% endif %}
+      {% if profile.orcid %}<a href="{{ profile.orcid }}">ORCID</a>{% endif %}
+      <a href="{{ '/assets/publications.bib' | relative_url }}">BibTeX</a>
+    </p>
+  </div>
+  {% for group in page.publication_groups %}
+  {% assign pubs = site.data.publications | where: "type", group.type %}
+  {% if pubs.size > 0 %}
+  <h3 class="group">{{ group.heading }}</h3>
+  {% for pub in pubs %}{% include publication.html pub=pub %}{% endfor %}
+  {% endif %}
+  {% endfor %}
+</section>
+
+<section id="service">
+  <h2>Supervision and reviewing</h2>
+  <dl class="skills">
+    {% for item in site.data.service %}
+    <div class="row">
+      <dt class="row-label">{{ item.label }}</dt>
+      <dd class="row-body">{{ item.text }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
 </section>

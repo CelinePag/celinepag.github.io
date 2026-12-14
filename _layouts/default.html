@@ -15,28 +15,26 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <nav aria-label="Main">
-        <a href="{{ '/' | relative_url }}#projects">Projects</a>
-        <a href="{{ '/' | relative_url }}#experience">Experience</a>
-        <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div class="page">
+    <header class="profile">
+      {% if page.url == '/' %}<h1 class="name">{{ site.title }}</h1>{% else %}<p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>{% endif %}
+      {% if profile.photo %}<img class="photo" src="{{ profile.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="220" height="220">{% else %}<div class="photo" aria-hidden="true">{{ profile.initials }}</div>{% endif %}
+      <p class="headline">{{ profile.headline }}</p>
+      <p>{{ profile.pitch }}</p>
+      {% if profile.availability %}<p class="availability">{{ profile.availability }}</p>{% endif %}
+      <ul class="buttons">
+        {% if profile.cv %}<li><a class="primary" href="{{ profile.cv | relative_url }}">CV (PDF)</a></li>{% endif %}
+        {% if profile.linkedin %}<li><a href="{{ profile.linkedin }}">LinkedIn</a></li>{% endif %}
+        {% if profile.scholar %}<li><a href="{{ profile.scholar }}">Scholar</a></li>{% endif %}
+        {% if profile.github %}<li><a href="{{ profile.github }}">GitHub</a></li>{% endif %}
+        {% if profile.email %}<li><a href="mailto:{{ profile.email }}">Email</a></li>{% endif %}
+      </ul>
+    </header>
 
-  <main id="main" class="wrap">
-    {{ content }}
-  </main>
-
-  <footer class="site-footer" id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      {% if profile.availability %}<p>{{ profile.availability }}</p>{% endif %}
-      {% include profile-links.html %}
-    </div>
-  </footer>
+    <main id="main">
+      {% if page.url != '/' %}<p class="back"><a href="{{ '/' | relative_url }}">Back to the main page</a></p>{% endif %}
+      {{ content }}
+    </main>
+  </div>
 </body>
 </html>

@@ -8,12 +8,13 @@ All the text lives in `_data/`. No HTML needed.
 
 | File | Content |
 | --- | --- |
-| `_data/profile.yml` | Headline, pitch, links, CV, photo |
-| `_data/projects.yml` | Selected projects |
+| `_data/profile.yml` | Left column: title, introduction, links, CV, photo |
+| `_data/projects.yml` | Projects. `recent: true` also gives one a card on the home page |
 | `_data/experience.yml` | Jobs and degrees |
 | `_data/skills.yml` | Skills |
-| `_data/publications.yml` | Publications and talks. `selected: true` also shows one on the home page |
-| `_data/research.yml` | Introduction and academic service on the publications page |
+| `_data/publications.yml` | Publications and talks |
+| `_data/service.yml` | Supervision and reviewing |
+| `assets/img/` | Project figures and card banners |
 | `assets/publications.bib` | BibTeX file offered for download |
 | `_config.yml` | Name and the description used by search engines |
 

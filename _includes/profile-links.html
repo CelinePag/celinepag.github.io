@@ -1,9 +1,0 @@
-{% assign profile = site.data.profile %}
-<ul class="profile-links">
-  {% if profile.cv %}<li><a class="primary" href="{{ profile.cv | relative_url }}">Download CV (PDF)</a></li>{% endif %}
-  {% if profile.email %}<li><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></li>{% endif %}
-  {% if profile.linkedin %}<li><a href="{{ profile.linkedin }}">LinkedIn</a></li>{% endif %}
-  {% if profile.github %}<li><a href="{{ profile.github }}">GitHub</a></li>{% endif %}
-  {% if profile.scholar %}<li><a href="{{ profile.scholar }}">Google Scholar</a></li>{% endif %}
-  {% if profile.orcid %}<li><a href="{{ profile.orcid }}">ORCID</a></li>{% endif %}
-</ul>

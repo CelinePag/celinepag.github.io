@@ -1,0 +1,32 @@
+---
+layout: default
+title: Projects
+description: Projects by Céline Pagnier in optimization, simulation, machine learning and web development.
+permalink: /projects/
+---
+<h1>Projects</h1>
+<section>
+  {% for project in site.data.projects %}
+  <article class="row" id="{{ project.id }}">
+    <div class="row-label">
+      {% if project.tools %}<ul class="tools">{% for tool in project.tools %}<li>{{ tool }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    <div class="row-body">
+      <h2 class="project-title">{{ project.title }}</h2>
+      <p>{{ project.problem }}</p>
+      {% if project.points %}<ul>{% for point in project.points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}
+      <p>{{ project.approach }}</p>
+      {% if project.result %}<p><strong>Result:</strong> {{ project.result }}</p>{% endif %}
+      {% if project.figure %}
+      <figure{% if project.figure.small %} class="small"{% endif %}>
+        <a href="{{ project.figure.src | relative_url }}"><img src="{{ project.figure.src | relative_url }}" alt="{{ project.figure.alt | escape }}" width="{{ project.figure.width }}" height="{{ project.figure.height }}"></a>
+        {% if project.figure.caption %}<figcaption>{{ project.figure.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
+      {% if project.links %}
+      <p class="links">{% for link in project.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>

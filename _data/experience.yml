@@ -1,35 +1,29 @@
-# Jobs and degrees together, most recent first. `points` is optional.
+# Jobs and degrees together, most recent first. `summary` is optional: one or two sentences.
 
-- role: "PhD candidate in operations research (salaried position)"
-  organisation: "Norwegian University of Science and Technology (NTNU), Trondheim, Norway"
+- role: "PhD candidate in operations research"
+  organisation: "Norwegian University of Science and Technology (NTNU), Trondheim"
   period: "Nov 2023 – present"
-  points:
-    - "Turned planning questions from industry and research partners into models, with the charging operator Uno-X, the Institute for Energy Technology and the partners of the NTRANS research centre."
-    - "Assembled national datasets from many sources: freight flows, road networks, grid capacity, hourly electricity prices and elevation data."
-    - "Presented results to industry partners and at international conferences, and co-supervised a master's thesis."
-    - "Defence expected in early 2027."
+  summary: "Optimization and machine learning for electric road freight, with industry and research partners. Defence expected in early 2027."
 
 - role: "Visiting researcher"
   organisation: "G-SCOP, Grenoble INP – UGA, France"
   period: "Apr – Jun 2026"
-  points:
-    - "Initiated a collaboration with G-SCOP and LAAS-CNRS (Toulouse) on scheduling electric trucks under uncertainty, which led to a joint paper."
+  summary: "Started a collaboration on electric truck scheduling that led to a joint paper."
 
 - role: "Project engineer"
   organisation: "BG ingénieurs conseils, Aix-les-Bains, France"
   period: "Mar 2020 – Oct 2023"
-  points:
-    - "Worked on the excavated-material logistics of the Lyon–Turin base tunnel and on other tunnel projects, starting with a six-month internship."
-    - "Prepared tender documents and took part in the technical and financial analysis of offers for a contract of about 800 million euros."
-    - "Built tools that colleagues used daily, including Python tools for engineers without programming experience and a Revit workflow that places equipment in 3D models of subway tunnels."
-    - "Wrote the requirements specification for a digital twin of the material flows."
+  summary: "Simulated the flows of optimal reuse of excavated rock for the Lyon–Turin base tunnel, took part in the analysis of offers for a contract of about 800 million euros."
 
 - role: "Master of Science in Engineering (Ingénieure civile des Mines)"
   organisation: "Mines Nancy, France"
   period: "2017 – 2020"
-  points:
-    - "Geo-engineering, with courses in machine learning, statistics and optimization."
+  summary: "Geo-engineering, with courses in machine learning, statistics and optimization."
 
 - role: "Master in Civil Engineering, risk specialization"
   organisation: "Université de Lorraine, Nancy, France"
   period: "2019 – 2020"
+
+- role: "Preparatory classes for the Grandes Écoles (PCSI/PSI*)"
+  organisation: "Lycée Champollion, Grenoble, France"
+  period: "2015 – 2017"
