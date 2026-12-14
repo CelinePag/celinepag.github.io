@@ -1,0 +1,10 @@
+# Use the words that appear in the job ads you are answering.
+
+- group: Optimisation and modelling
+  items: ["TODO: methods", "TODO: solvers"]
+- group: Programming
+  items: ["TODO: languages", "TODO: libraries and tools"]
+- group: Domain knowledge
+  items: ["TODO: sectors you know"]
+- group: Languages
+  items: ["TODO: language (level)"]

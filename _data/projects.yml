@@ -1,0 +1,23 @@
+# Three or four projects, strongest first.
+# For each one: the problem in business terms, what you did, and what came out of it.
+# `links` can hold any number of entries, or be removed.
+
+- title: "TODO: project name"
+  problem: "TODO: who had which problem, and why it mattered (cost, time, emissions, risk)."
+  approach: "TODO: what you built yourself, and the method in one plain sentence."
+  result: "TODO: the outcome, with a number if you can."
+  tools: ["TODO: language", "TODO: solver or library"]
+  links:
+    - {label: "Code", url: "https://github.com/CelinePag"}
+
+- title: "TODO: second project"
+  problem: "TODO: the problem."
+  approach: "TODO: what you built."
+  result: "TODO: the outcome."
+  tools: ["TODO: tools"]
+
+- title: "TODO: third project, possibly something outside research that shows software skills"
+  problem: "TODO: the problem."
+  approach: "TODO: what you built."
+  result: "TODO: the outcome."
+  tools: ["TODO: tools"]

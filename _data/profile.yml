@@ -1,0 +1,23 @@
+# The top of the home page, and the links used across the site.
+# Leave a field empty to hide it.
+
+headline: "TODO: the job title you want to be found for"
+
+pitch: >-
+  TODO: two or three sentences for a recruiter. What problems do you solve, with
+  which methods, and for whom? Keep the academic vocabulary for the publications page.
+
+looking_for: "TODO: type of role, location or remote, and start date"
+
+# This page is public, so an address written here can be collected by spammers.
+email:
+linkedin:          # full URL
+github: https://github.com/CelinePag
+scholar:           # full URL of the Google Scholar profile
+orcid:             # full URL, https://orcid.org/...
+
+cv:                # put the PDF in assets/ and write its path, e.g. /assets/cv.pdf
+photo:             # same, e.g. /assets/photo.jpg (square, at least 400 x 400 px)
+
+# How your name is written in author lists. It is shown in bold there.
+citation_name: "C. Pagnier"

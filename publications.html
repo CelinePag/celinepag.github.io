@@ -1,0 +1,22 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+groups:
+  - {type: journal, heading: Journal articles}
+  - {type: preprint, heading: Preprints and papers under review}
+  - {type: conference, heading: Conference papers and talks}
+  - {type: thesis, heading: Theses}
+---
+<h1>Publications</h1>
+{% if site.data.profile.scholar %}<p>Also on <a href="{{ site.data.profile.scholar }}">Google Scholar</a>.</p>{% endif %}
+
+{% for group in page.groups %}
+{% assign pubs = site.data.publications | where: "type", group.type %}
+{% if pubs.size > 0 %}
+<section id="{{ group.type }}">
+  <h2>{{ group.heading }}</h2>
+  {% for pub in pubs %}{% include publication.html pub=pub %}{% endfor %}
+</section>
+{% endif %}
+{% endfor %}

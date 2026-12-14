@@ -1,0 +1,36 @@
+# Most recent first: the site keeps the order of this file.
+#
+# type      journal, preprint, conference or thesis. Any other value is not displayed.
+# selected  true shows the paper on the home page as well (two or three is enough).
+# takeaway  one sentence a non-researcher understands. Optional.
+# links     any number of entries, or none.
+
+- title: "TODO: title of a journal article"
+  authors: "C. Pagnier, A. Coauthor, B. Coauthor"
+  venue: "TODO: journal"
+  year: "20XX"
+  type: journal
+  selected: true
+  takeaway: "TODO: what a company or a public agency can learn from this paper."
+  links:
+    - {label: "DOI", url: "https://doi.org/"}
+
+- title: "TODO: title of a paper under review"
+  authors: "C. Pagnier, A. Coauthor"
+  venue: "TODO: preprint server, or 'Under review'"
+  year: "20XX"
+  type: preprint
+  selected: true
+  takeaway: "TODO: the takeaway."
+
+- title: "TODO: title of a conference talk or paper"
+  authors: "C. Pagnier, A. Coauthor"
+  venue: "TODO: conference, city"
+  year: "20XX"
+  type: conference
+
+- title: "TODO: thesis title"
+  authors: "C. Pagnier"
+  venue: "TODO: thesis type, university"
+  year: "20XX"
+  type: thesis

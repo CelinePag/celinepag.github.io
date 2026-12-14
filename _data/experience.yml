@@ -1,0 +1,18 @@
+# Jobs and degrees together, most recent first.
+
+- role: "TODO: current position"
+  organisation: "TODO: employer, city"
+  period: "TODO: 20XX – now"
+  points:
+    - "TODO: a responsibility or achievement that an industry reader recognises."
+    - "TODO: collaboration with companies, project management, teaching, supervision."
+
+- role: "TODO: previous position or internship"
+  organisation: "TODO: employer, city"
+  period: "TODO: 20XX – 20XX"
+  points:
+    - "TODO: what you delivered."
+
+- role: "TODO: degree"
+  organisation: "TODO: university, city"
+  period: "TODO: 20XX – 20XX"

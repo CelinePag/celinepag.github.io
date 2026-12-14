@@ -1,3 +1,8 @@
-theme: jekyll-theme-minimal
 title: Céline Pagnier
-description: TBU
+# Shown by search engines and in link previews (LinkedIn, Slack, ...). Max ~155 characters.
+description: "TODO: one sentence saying what you do and for which kind of organisation."
+
+# `url` and `baseurl` are left out on purpose: GitHub Pages fills them in.
+
+exclude:
+  - README.md

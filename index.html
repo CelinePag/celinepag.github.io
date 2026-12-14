@@ -1,0 +1,69 @@
+---
+layout: default
+---
+{% assign profile = site.data.profile %}
+<section class="hero">
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p class="headline">{{ profile.headline }}</p>
+    <p class="pitch">{{ profile.pitch }}</p>
+    {% if profile.looking_for %}<p class="looking-for"><strong>Looking for:</strong> {{ profile.looking_for }}</p>{% endif %}
+    {% include profile-links.html %}
+  </div>
+  {% if profile.photo %}<img src="{{ profile.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="200" height="200">{% endif %}
+</section>
+
+<section id="projects">
+  <h2>Selected projects</h2>
+  {% for project in site.data.projects %}
+  <article class="row">
+    <div class="row-label">
+      {% if project.tools %}<ul class="tools">{% for tool in project.tools %}<li>{{ tool }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    <div class="row-body">
+      <h3>{{ project.title }}</h3>
+      <p>{{ project.problem }}</p>
+      <p>{{ project.approach }}</p>
+      {% if project.result %}<p class="result"><strong>Result:</strong> {{ project.result }}</p>{% endif %}
+      {% if project.links %}
+      <p class="links">{% for link in project.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+<section id="experience">
+  <h2>Experience and education</h2>
+  <div class="route">
+    {% for item in site.data.experience %}
+    <article class="row">
+      <p class="row-label">{{ item.period }}</p>
+      <div class="row-body">
+        <h3>{{ item.role }}</h3>
+        <p class="meta">{{ item.organisation }}</p>
+        {% if item.points %}<ul>{% for point in item.points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    {% for skill in site.data.skills %}
+    <div class="row">
+      <dt class="row-label">{{ skill.group }}</dt>
+      <dd class="row-body">{{ skill.items | join: ", " }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section id="publications">
+  <h2>Selected publications</h2>
+  {% assign selected = site.data.publications | where: "selected", true %}
+  {% for pub in selected %}{% include publication.html pub=pub %}{% endfor %}
+  <p class="more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+</section>
