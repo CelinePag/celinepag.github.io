@@ -1,0 +1,23 @@
+# "Outside work", at the very end of the home page.
+# Leave a field empty to hide it.
+
+text: >-
+  I photograph the night sky, often combining many exposures to bring out faint detail. I also
+  ski, climb, cycle and run trails, and map it all with Dahu Trails.
+
+# Galleries, shown to the right of the title.
+links:
+  - {label: "AstroBin", url: "https://www.astrobin.com/users/Celine15/"}
+
+# Two or three pictures, cropped to 3:2 on the page. A click opens the whole picture.
+# Put the files in assets/img/. `alt` describes the picture for people who cannot see it.
+images:
+  - src: /assets/img/northern-lights.jpg
+    alt: "Green and purple northern lights above a rocky headland, a fjord and a few lit houses."
+    caption: "Northern lights"
+  - src: /assets/img/orion-nebula.jpg
+    alt: "A bright blue and pink cloud of gas among stars, with a smaller blue cloud to its left."
+    caption: "Orion Nebula and Running Man Nebula"
+  - src: /assets/img/north-america-nebula.jpg
+    alt: "A dense field of stars with a faint red cloud of gas, below a bright blue-white star."
+    caption: "North America Nebula, below the star Deneb"

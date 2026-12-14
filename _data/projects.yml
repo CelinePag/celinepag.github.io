@@ -9,7 +9,7 @@
 #   summary     one or two sentences
 #   keywords    three or four
 #   languages   optional. Share of the code in %, largest first. The shares must add up to 100.
-#               Colours exist for Python, Julia, Bash, JS, CSS, HTML and VBA. To add a language,
+#               Colours exist for Python, Julia, Bash, JS, CSS, HTML, VBA and GAMS. To add a language,
 #               give it a colour in assets/css/main.css.
 # A link labelled "Code" is also shown on the card.
 

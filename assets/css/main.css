@@ -19,6 +19,7 @@
   --css: #ee7fac;
   --html: #6a4ce2;
   --vba: #ec4647;
+  --gams: #81470e;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -38,6 +39,7 @@
     --css: #e24d8b;
     --html: #9887ef;
     --vba: #eb6263;
+    --gams: #975c20;
   }
 }
 
@@ -161,6 +163,7 @@ section > h2 { margin-bottom: 1.1rem; }
 .pie .lang-css { stroke: var(--css); }
 .pie .lang-html { stroke: var(--html); }
 .pie .lang-vba { stroke: var(--vba); }
+.pie .lang-gams { stroke: var(--gams); }
 
 /* One row: short label on the left, content on the right */
 .row {
@@ -184,6 +187,12 @@ figure { margin: 1.25rem 0 0; }
 figure img { display: block; width: auto; max-width: 100%; height: auto; max-height: 34rem; background: #fff; border: 1px solid var(--line); border-radius: 4px; }
 figure.small img { width: 8rem; background: none; border: 0; }
 figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+
+/* Outside work */
+.outside-text { max-width: 38rem; margin: 0; }
+.photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
+.photos figure { margin: 0; max-width: 25rem; }
+.photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: none; }
 
 /* Publications */
 .group { margin: 2rem 0 0.75rem; }

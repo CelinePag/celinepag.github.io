@@ -88,3 +88,22 @@ publication_groups:
     {% endfor %}
   </dl>
 </section>
+
+{% assign outside = site.data.outside %}
+<section id="outside">
+  <div class="section-head">
+    <h2>Outside work</h2>
+    {% if outside.links %}<p class="links">{% for link in outside.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>{% endif %}
+  </div>
+  <p class="outside-text">{{ outside.text }}</p>
+  {% if outside.images %}
+  <div class="photos">
+    {% for image in outside.images %}
+    <figure>
+      <a href="{{ image.src | relative_url }}"><img src="{{ image.src | relative_url }}" alt="{{ image.alt | escape }}" loading="lazy"></a>
+      {% if image.caption %}<figcaption>{{ image.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
