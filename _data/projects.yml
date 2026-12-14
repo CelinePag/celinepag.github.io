@@ -124,7 +124,8 @@
     with near-identical decisions.
   keywords: ["Stochastic programming", "Scenario reduction", "Clustering"]
   languages:
-    - {name: Python, share: 100}
+    - {name: Python, share: 95}
+    - {name: GAMS, share: 5}
   problem: >-
     Energy investments last for decades, while prices, policy and demand are hard to predict.
     Planning for many possible futures at once makes a national energy model very slow to solve.
