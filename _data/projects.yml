@@ -225,7 +225,7 @@
     I designed and developed it, from the database to the interface. It imports activities from the
     Strava API with live progress, simplifies tracks on the server so that the map loads quickly,
     and uses edit locks and version checks so that two people cannot overwrite each other's work.
-    The app runs in production. Its code is private.
+    The app runs in production, and using it requires an account. Its code is private.
   figure:
     src: /assets/img/dahu-trails.webp
     width: 484
@@ -233,3 +233,5 @@
     small: true
     alt: "Dahu Trails logo, a mountain goat in an orange badge."
   tools: ["Python, Django", "JavaScript", "Mapbox GL JS", "pandas, Plotly"]
+  links:
+    - {label: "Website", url: "https://www.dahutrails.fr/"}

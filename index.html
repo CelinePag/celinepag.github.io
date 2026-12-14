@@ -17,6 +17,7 @@ publication_groups:
     {% assign selected = site.data.projects | where: "selected", true %}
     {% for project in selected %}
     {% assign code = project.links | where: "label", "Code" | first %}
+    {% assign website = project.links | where: "label", "Website" | first %}
     <article class="card">
       {% if project.card_image %}<img src="{{ project.card_image | relative_url }}" alt="" width="760" height="290">{% endif %}
       <h3><a href="{{ '/projects/' | relative_url }}#{{ project.id }}">{{ project.card_title }}</a></h3>
@@ -26,6 +27,7 @@ publication_groups:
         {% if project.card_tools %}<ul class="tags" aria-label="Main tools">{% for tool in project.card_tools %}<li>{{ tool }}</li>{% endfor %}</ul>{% endif %}
         {% if project.languages %}{% include language-bar.html languages=project.languages %}{% endif %}
         {% if code %}<a class="code" href="{{ code.url }}" aria-label="Code of {{ project.card_title }} on GitHub">Code on GitHub</a>{% endif %}
+        {% if website %}<a class="code" href="{{ website.url }}" aria-label="Website of {{ project.card_title }}">Website</a>{% endif %}
       </div>
     </article>
     {% endfor %}
