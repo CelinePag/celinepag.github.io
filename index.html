@@ -7,7 +7,7 @@ layout: default
     <h1>{{ site.title }}</h1>
     <p class="headline">{{ profile.headline }}</p>
     <p class="pitch">{{ profile.pitch }}</p>
-    {% if profile.looking_for %}<p class="looking-for"><strong>Looking for:</strong> {{ profile.looking_for }}</p>{% endif %}
+    {% if profile.availability %}<p class="availability">{{ profile.availability }}</p>{% endif %}
     {% include profile-links.html %}
   </div>
   {% if profile.photo %}<img src="{{ profile.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="200" height="200">{% endif %}
@@ -23,6 +23,7 @@ layout: default
     <div class="row-body">
       <h3>{{ project.title }}</h3>
       <p>{{ project.problem }}</p>
+      {% if project.points %}<ul>{% for point in project.points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}
       <p>{{ project.approach }}</p>
       {% if project.result %}<p class="result"><strong>Result:</strong> {{ project.result }}</p>{% endif %}
       {% if project.links %}

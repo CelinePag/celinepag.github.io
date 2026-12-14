@@ -1,36 +1,90 @@
 # Most recent first: the site keeps the order of this file.
 #
-# type      journal, preprint, conference or thesis. Any other value is not displayed.
+# type      journal, preprint, professional, thesis or conference.
+#           Any other value is not displayed. The headings are set in publications.html.
 # selected  true shows the paper on the home page as well (two or three is enough).
 # takeaway  one sentence a non-researcher understands. Optional.
 # links     any number of entries, or none.
+# venue     leave it out for a paper that is not published yet.
+#
+# When a paper is added here, add it to assets/publications.bib too.
 
-- title: "TODO: title of a journal article"
-  authors: "C. Pagnier, A. Coauthor, B. Coauthor"
-  venue: "TODO: journal"
-  year: "20XX"
-  type: journal
-  selected: true
-  takeaway: "TODO: what a company or a public agency can learn from this paper."
-  links:
-    - {label: "DOI", url: "https://doi.org/"}
-
-- title: "TODO: title of a paper under review"
-  authors: "C. Pagnier, A. Coauthor"
-  venue: "TODO: preprint server, or 'Under review'"
-  year: "20XX"
+- title: "Scheduling of driver activities for long-distance electric truck operations under uncertainty"
+  authors: "C. Pagnier, M. Nattaf, M.-L. Espinouse, C. Briand, S. J. S. Bakker"
+  venue: "Preprint, arXiv:2612.18310"
+  year: 2026
   type: preprint
   selected: true
-  takeaway: "TODO: the takeaway."
+  takeaway: "With the charging network the EU targets for 2030, long routes take about 10% longer with an electric truck than with diesel. More powerful chargers bring that below 5%."
+  links:
+    - {label: "arXiv", url: "https://arxiv.org/abs/2612.18310"}
 
-- title: "TODO: title of a conference talk or paper"
-  authors: "C. Pagnier, A. Coauthor"
-  venue: "TODO: conference, city"
-  year: "20XX"
+- title: "Charging station location planning for electric trucks under demand and grid uncertainty"
+  authors: "C. Pagnier, T. G. Holen, T. H. de Lange, P. Levin, S. J. S. Bakker, P. Schütz"
+  venue: "Preprint, arXiv:2603.01782"
+  year: 2026
+  type: preprint
+  selected: true
+  takeaway: "A small core of charging stations is worth building whatever the future brings, and limited grid capacity favours many spread-out stations over a few large ones."
+  links:
+    - {label: "arXiv", url: "https://arxiv.org/abs/2603.01782"}
+
+- title: "Linking freight transport and energy system models for strategic investments decisions"
+  authors: "C. Pagnier, S. J. S. Bakker, P. Seljom"
+  venue: "Transportation Research Part D: Transport and Environment, 150, 105114"
+  year: 2026
+  type: journal
+  selected: true
+  takeaway: "Planning freight and energy together gives very different results from planning them apart, and a single exchange of data between the two models is not enough."
+  links:
+    - {label: "DOI", url: "https://doi.org/10.1016/j.trd.2025.105114"}
+
+- title: "Addressing long-term uncertainty in energy system optimization: a cost-driven scenario reduction approach"
+  authors: "C. Pagnier, S. J. S. Bakker, P. Seljom, A. Tomasgard"
+  year: "Submitted"
+  type: preprint
+  takeaway: "A few well-chosen scenarios lead to nearly the same energy investments as the full set of 64, in much less computation time."
+
+- title: "Low-Carbon Transition of Norwegian Transport Sectors"
+  authors: "FME NTRANS – Norwegian Centre for Energy Transition Strategies (C. Pagnier, contributing author)"
+  venue: "Report, ISBN 978-82-93863-51-9"
+  year: 2026
+  type: professional
+
+- title: "Modélisation des incertitudes et optimisation de la gestion des matériaux excavés sur le tunnel de base du Mont-Cenis"
+  authors: "C. Pagnier"
+  venue: "Travaux, 985, 60–65"
+  year: 2023
+  type: professional
+  takeaway: "In French. Uncertainty modelling and optimization of the management of excavated materials on the Mont-Cenis base tunnel. Finalist for the Jean Goguel prize 2022."
+
+- title: "Contractualiser la gestion et l'emploi des matériaux excavés : une approche incitative inédite retenue sur le Lyon-Turin"
+  authors: "F. Redoutey, C. Pagnier, et al."
+  venue: "AFTES International Congress 2023"
+  year: 2023
+  type: professional
+  takeaway: "In French. An incentive approach to contracting the management and use of excavated material, adopted on the Lyon–Turin base tunnel."
+
+- title: "Decarbonizing freight transport: Optimization under uncertainty across transport and energy systems"
+  authors: "C. Pagnier"
+  venue: "PhD thesis, Norwegian University of Science and Technology (NTNU)"
+  year: "Expected 2027"
+  type: thesis
+
+- title: "Locating charging stations for battery-electric heavy-duty vehicles"
+  authors: "T. G. Holen, T. H. de Lange, P. Levin, C. Pagnier, P. Schütz"
+  venue: "17th International Conference on Stochastic Programming (SP XVII), Paris, France"
+  year: 2025
   type: conference
 
-- title: "TODO: thesis title"
-  authors: "C. Pagnier"
-  venue: "TODO: thesis type, university"
-  year: "20XX"
-  type: thesis
+- title: "Addressing long-term uncertainties in the Norwegian energy system: a cost-driven scenario generation approach"
+  authors: "C. Pagnier, S. J. S. Bakker, P. Seljom, A. Tomasgard"
+  venue: "International Energy Workshop (IEW), Nara, Japan"
+  year: 2025
+  type: conference
+
+- title: "Linking freight transport and energy system models for coherent strategic investment decisions"
+  authors: "C. Pagnier, S. J. S. Bakker, P. Seljom"
+  venue: "33rd European Conference on Operational Research (EURO 2024), Copenhagen, Denmark"
+  year: 2024
+  type: conference

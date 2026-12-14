@@ -12,10 +12,12 @@ All the text lives in `_data/`. No HTML needed.
 | `_data/projects.yml` | Selected projects |
 | `_data/experience.yml` | Jobs and degrees |
 | `_data/skills.yml` | Skills |
-| `_data/publications.yml` | Publications. `selected: true` also shows one on the home page |
+| `_data/publications.yml` | Publications and talks. `selected: true` also shows one on the home page |
+| `_data/research.yml` | Introduction and academic service on the publications page |
+| `assets/publications.bib` | BibTeX file offered for download |
 | `_config.yml` | Name and the description used by search engines |
 
-Every entry that still needs filling in contains the word `TODO`. Search for it before publishing.
+To add a CV or a photo, put the file in `assets/` and write its path in `_data/profile.yml`.
 
 Keep the quotes around any text that contains a colon.
 

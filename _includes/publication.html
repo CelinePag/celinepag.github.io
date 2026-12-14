@@ -5,7 +5,7 @@
   <p class="row-label">{{ entry.year }}</p>
   <div class="row-body">
     <h3>{{ entry.title }}</h3>
-    <p class="meta">{% if profile.citation_name %}{{ entry.authors | replace: profile.citation_name, me }}{% else %}{{ entry.authors }}{% endif %}. <cite>{{ entry.venue }}</cite></p>
+    <p class="meta">{% if profile.citation_name %}{{ entry.authors | replace: profile.citation_name, me }}{% else %}{{ entry.authors }}{% endif %}{% if entry.venue %}<br><cite>{{ entry.venue }}</cite>{% endif %}</p>
     {% if entry.takeaway %}<p>{{ entry.takeaway }}</p>{% endif %}
     {% if entry.links %}
     <p class="links">{% for link in entry.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>

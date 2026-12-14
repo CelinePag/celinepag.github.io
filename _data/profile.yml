@@ -1,20 +1,22 @@
 # The top of the home page, and the links used across the site.
 # Leave a field empty to hide it.
 
-headline: "TODO: the job title you want to be found for"
+headline: "Operations research and machine learning for freight transport and energy"
 
 pitch: >-
-  TODO: two or three sentences for a recruiter. What problems do you solve, with
-  which methods, and for whom? Keep the academic vocabulary for the publications page.
+  I build optimization and machine-learning models for decisions that have to be made
+  before the future is known: where to build truck chargers, how to run electric trucks,
+  how to plan a national energy system. I am a PhD candidate at NTNU in Trondheim, Norway,
+  and an engineer from Mines Nancy. Before my PhD, I spent three and a half years as a
+  project engineer on the Lyon–Turin base tunnel.
 
-looking_for: "TODO: type of role, location or remote, and start date"
+availability: "Available for new positions from early 2027."
 
-# This page is public, so an address written here can be collected by spammers.
-email:
-linkedin:          # full URL
+email: celine.pagnier@ntnu.no
+linkedin: https://www.linkedin.com/in/celine-pagnier/
 github: https://github.com/CelinePag
-scholar:           # full URL of the Google Scholar profile
-orcid:             # full URL, https://orcid.org/...
+scholar: https://scholar.google.com/citations?user=YdzTmWUAAAAJ
+orcid: https://orcid.org/0009-0009-7276-9525
 
 cv:                # put the PDF in assets/ and write its path, e.g. /assets/cv.pdf
 photo:             # same, e.g. /assets/photo.jpg (square, at least 400 x 400 px)

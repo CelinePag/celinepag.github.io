@@ -1,15 +1,24 @@
 ---
 layout: default
 title: Publications
+description: Publications, conference presentations and academic service of Céline Pagnier, PhD candidate in operations research at NTNU.
 permalink: /publications/
 groups:
   - {type: journal, heading: Journal articles}
-  - {type: preprint, heading: Preprints and papers under review}
-  - {type: conference, heading: Conference papers and talks}
-  - {type: thesis, heading: Theses}
+  - {type: preprint, heading: Preprints and submitted manuscripts}
+  - {type: thesis, heading: PhD thesis}
+  - {type: professional, heading: Reports and professional publications}
+  - {type: conference, heading: Conference presentations}
 ---
+{% assign profile = site.data.profile %}
+{% assign research = site.data.research %}
 <h1>Publications</h1>
-{% if site.data.profile.scholar %}<p>Also on <a href="{{ site.data.profile.scholar }}">Google Scholar</a>.</p>{% endif %}
+<p class="pitch">{{ research.intro }}</p>
+<p class="links">
+  {% if profile.scholar %}<a href="{{ profile.scholar }}">Google Scholar</a>{% endif %}
+  {% if profile.orcid %}<a href="{{ profile.orcid }}">ORCID</a>{% endif %}
+  <a href="{{ '/assets/publications.bib' | relative_url }}">BibTeX file</a>
+</p>
 
 {% for group in page.groups %}
 {% assign pubs = site.data.publications | where: "type", group.type %}
@@ -20,3 +29,15 @@ groups:
 </section>
 {% endif %}
 {% endfor %}
+
+<section id="service">
+  <h2>Supervision and reviewing</h2>
+  <dl class="skills">
+    {% for item in research.service %}
+    <div class="row">
+      <dt class="row-label">{{ item.label }}</dt>
+      <dd class="row-body">{{ item.text }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+</section>

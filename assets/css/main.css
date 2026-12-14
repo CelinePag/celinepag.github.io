@@ -72,7 +72,7 @@ section > h2 { margin-bottom: 1.25rem; }
 .hero img { width: 12.5rem; height: 12.5rem; object-fit: cover; border-radius: 50%; }
 .headline { font-family: var(--serif); font-size: 1.4rem; line-height: 1.35; color: var(--accent); }
 .pitch { max-width: 38rem; margin-top: 1.25rem; font-size: 1.125rem; }
-.looking-for { max-width: 38rem; margin-top: 1rem; }
+.availability { max-width: 38rem; margin-top: 1rem; font-weight: 600; }
 
 .profile-links { list-style: none; margin: 1.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .profile-links a {
