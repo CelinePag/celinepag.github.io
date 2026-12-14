@@ -36,6 +36,14 @@
   links:
     - {label: "DOI", url: "https://doi.org/10.1016/j.trd.2025.105114"}
 
+- title: "Learning-enhanced rollout policies for electric truck driver scheduling"
+  authors: "C. Pagnier, S. J. S. Bakker"
+  year: "Submitted"
+  type: preprint
+  takeaway: "Neural networks trained on an optimizer's decisions plan a truck driver's stops in about a second instead of over a minute, with slightly better results."
+  links:
+    - {label: "Code", url: "https://github.com/CelinePag/Learning-Rollout-Electric-Truck-Driver"}
+
 - title: "Addressing long-term uncertainty in energy system optimization: a cost-driven scenario reduction approach"
   authors: "C. Pagnier, S. J. S. Bakker, P. Seljom, A. Tomasgard"
   year: "Submitted"

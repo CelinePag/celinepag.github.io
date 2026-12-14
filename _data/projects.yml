@@ -21,23 +21,28 @@
   card_image: /assets/img/learning-to-plan-card.svg
   summary: >-
     Neural networks that learn from an optimizer when an electric truck should charge and its driver
-    rest. They decide in about a second instead of over a minute, with plans just as good.
+    rest. They decide in about a second instead of over a minute, with slightly better plans.
   keywords: ["Machine learning", "Imitation learning", "Simulation"]
   card_tools: ["PyTorch", "NumPy", "Pyomo", "Gurobi"]
   languages:
     - {name: Python, share: 98}
     - {name: Bash, share: 2}
   problem: >-
-    An optimizer can decide when an electric truck should charge and when its driver should rest,
-    but each decision takes it more than a minute. That is too slow to use on the road.
+    An optimizer can decide when an electric truck should charge and when its driver should rest.
+    But each decision takes it 77 seconds on average, and up to 18 minutes, which is too slow to
+    use on the road.
   approach: >-
-    I trained neural networks on the optimizer's own evaluation of every possible action. A filter
-    blocks the actions that risk breaking the driving-time rules. When the networks hesitate, the
-    best options are simulated to the end of the route, and the networks then learn from these
+    I trained three neural networks on 56,000 decisions of the optimizer. They predict how good an
+    action is, whether it is feasible, and how long to charge. A rule-based filter blocks the
+    actions that risk breaking the driving-time rules. When the best actions are nearly tied, each
+    one is simulated to the end of the route, and the first network then learns from these
     simulations. The paper is under review.
   result: >-
-    Decisions take about a second instead of more than a minute, with plans just as good as the
-    optimizer's.
+    On 144 test routes, a decision takes about a second, and the plans are on average 1.95% worse
+    than with perfect hindsight, against 3.05% for the optimizer. Without the simulations, a
+    decision takes about a millisecond and the plans are as good as the optimizer's. The training
+    routes matter: when chargers had different powers along a route, the networks only caught up
+    after training on such routes.
   tools: ["Python, PyTorch", "Pyomo, Gurobi", "Discrete-event simulation"]
   links:
     - {label: "Code", url: "https://github.com/CelinePag/Learning-Rollout-Electric-Truck-Driver"}
