@@ -7,7 +7,8 @@
 #   card_image  a banner, 760 x 290 px. If it is taller, only the bottom is shown, except on a
 #               wide card (the last one, when the number of cards is odd)
 #   summary     one or two sentences
-#   keywords    three or four
+#   keywords    three or four methods or themes
+#   card_tools  optional. The main libraries and software, shown as small tags
 #   languages   optional. Share of the code in %, largest first. The shares must add up to 100.
 #               Colours exist for Python, Julia, Bash, JS, CSS, HTML, VBA and GAMS. To add a language,
 #               give it a colour in assets/css/main.css.
@@ -22,6 +23,7 @@
     Neural networks that learn from an optimizer when an electric truck should charge and its driver
     rest. They decide in about a second instead of over a minute, with plans just as good.
   keywords: ["Machine learning", "Imitation learning", "Simulation"]
+  card_tools: ["PyTorch", "NumPy", "Pyomo", "Gurobi"]
   languages:
     - {name: Python, share: 98}
     - {name: Bash, share: 2}
@@ -49,6 +51,7 @@
     Where and when to build truck chargers across Norway, with uncertain demand and grid capacity.
     A small core of stations is worth building in every scenario.
   keywords: ["Stochastic programming", "Decomposition", "Facility location"]
+  card_tools: ["JuMP", "Gurobi"]
   languages:
     - {name: Julia, share: 80}
     - {name: Python, share: 11}
@@ -86,6 +89,7 @@
     When a driver should charge, rest and drive if travel times are uncertain. Re-planning at
     every stop comes within 2–5% of perfect hindsight.
   keywords: ["Simulation", "Optimization", "Scheduling"]
+  card_tools: ["NumPy", "Pyomo", "Gurobi"]
   languages:
     - {name: Python, share: 98}
     - {name: Bash, share: 2}
@@ -123,6 +127,7 @@
     Condenses 64 possible futures of the Norwegian energy system into 5 to 20 representative ones,
     with near-identical decisions.
   keywords: ["Stochastic programming", "Scenario reduction", "Clustering"]
+  card_tools: ["scikit-learn", "pandas", "Pyomo", "TIMES (VEDA)"]
   languages:
     - {name: Python, share: 95}
     - {name: GAMS, share: 5}
@@ -171,6 +176,7 @@
     For the Lyon–Turin base tunnel, I simulated the flows of about 20 million tonnes of rock at
     BG ingénieurs conseils. The results were used to size the processing plants.
   keywords: ["Monte-Carlo simulation", "Logistics", "Risk analysis"]
+  card_tools: ["pandas", "NumPy"]
   languages:    # estimated
     - {name: Python, share: 95}
     - {name: VBA, share: 5}
@@ -185,7 +191,7 @@
   result: >-
     The results were used to size the material processing plants. The method was published in the
     journal Travaux and was a finalist for the Jean Goguel prize in 2022.
-  tools: ["Python, VBA", "Monte-Carlo simulation"]
+  tools: ["Python, VBA", "pandas, NumPy", "Monte-Carlo simulation"]
 
 - title: "Dahu Trails, a web app for outdoor activities"
   id: dahu-trails
@@ -196,6 +202,7 @@
     A web app that puts all your Strava activities on one map, charts your training and helps you
     plan the next trip.
   keywords: ["Web app", "Interactive maps", "Strava API"]
+  card_tools: ["Django", "pandas", "Plotly", "Mapbox GL JS"]
   languages:
     - {name: JS, share: 48}
     - {name: Python, share: 25}

@@ -1,0 +1,7 @@
+{% comment %} Thin bar with the share of each language. Shares are percentages that add up to 100. {% endcomment %}
+<div class="bar" aria-hidden="true">{% for language in include.languages %}<i class="lang-{{ language.name | downcase }}" style="flex: {{ language.share }}"></i>{% endfor %}</div>
+<ul class="languages" aria-label="Share of the code by language">
+  {% for language in include.languages %}
+  <li><i class="lang-{{ language.name | downcase }}"></i>{{ language.name }} <span>{{ language.share }}%</span></li>
+  {% endfor %}
+</ul>

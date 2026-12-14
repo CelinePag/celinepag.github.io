@@ -21,11 +21,12 @@ publication_groups:
       {% if project.card_image %}<img src="{{ project.card_image | relative_url }}" alt="" width="760" height="290">{% endif %}
       <h3><a href="{{ '/projects/' | relative_url }}#{{ project.id }}">{{ project.card_title }}</a></h3>
       <p>{{ project.summary }}</p>
-      <div class="keywords">
-        <ul>{% for keyword in project.keywords %}<li>{{ keyword }}</li>{% endfor %}</ul>
-        {% if code %}<a href="{{ code.url }}" aria-label="Code of {{ project.card_title }} on GitHub">Code on GitHub</a>{% endif %}
+      <div class="card-foot">
+        <ul class="keywords">{% for keyword in project.keywords %}<li>{{ keyword }}</li>{% endfor %}</ul>
+        {% if project.card_tools %}<ul class="tags" aria-label="Main tools">{% for tool in project.card_tools %}<li>{{ tool }}</li>{% endfor %}</ul>{% endif %}
+        {% if project.languages %}{% include language-bar.html languages=project.languages %}{% endif %}
+        {% if code %}<a class="code" href="{{ code.url }}" aria-label="Code of {{ project.card_title }} on GitHub">Code on GitHub</a>{% endif %}
       </div>
-      {% if project.languages %}{% include language-pie.html languages=project.languages %}{% endif %}
     </article>
     {% endfor %}
   </div></div>
@@ -90,9 +91,9 @@ publication_groups:
 </section>
 
 {% assign outside = site.data.outside %}
-<section id="outside">
+<section id="hobbies">
   <div class="section-head">
-    <h2>Outside work</h2>
+    <h2>Hobbies</h2>
     {% if outside.links %}<p class="links">{% for link in outside.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>{% endif %}
   </div>
   <p class="outside-text">{{ outside.text }}</p>
