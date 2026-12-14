@@ -1,13 +1,14 @@
 # The left column of every page.
 # Leave a field empty to hide it.
 
-headline: "PhD candidate in operations research"
+headline: "Data science and optimization"
+position: "PhD candidate at NTNU, Norway"
 
 pitch: >-
-  I build optimization and machine-learning models for decisions under uncertainty in freight
+  I use data, machine learning and optimization to support decisions under uncertainty in freight
   transport and energy: where to build truck chargers, how to run electric trucks, how to plan
-  a national energy system. Before my PhD at NTNU in Trondheim, Norway, I spent three and a half
-  years as a project engineer on the Lyon–Turin base tunnel.
+  a national energy system. Before my PhD, I spent three and a half years as a project engineer
+  on the Lyon–Turin base tunnel.
 
 availability: "Available for new positions from early 2027."
 

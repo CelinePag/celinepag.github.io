@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290">
+  <!-- The network gets the state of the truck and one possible action, and rates that action.
+       All actions are rated in turn, and the best one is chosen. -->
+  <rect width="760" height="290" fill="#e6efec"/>
+  <path d="M212 46L302 41M212 46L302 93M212 46L302 145M212 46L302 197M212 46L302 249M212 112L302 41M212 112L302 93M212 112L302 145M212 112L302 197M212 112L302 249M212 178L302 41M212 178L302 93M212 178L302 145M212 178L302 197M212 178L302 249M212 244L302 41M212 244L302 93M212 244L302 145M212 244L302 197M212 244L302 249M302 41L392 41M302 41L392 93M302 41L392 145M302 41L392 197M302 41L392 249M302 93L392 41M302 93L392 93M302 93L392 145M302 93L392 197M302 93L392 249M302 145L392 41M302 145L392 93M302 145L392 145M302 145L392 197M302 145L392 249M302 197L392 41M302 197L392 93M302 197L392 145M302 197L392 197M302 197L392 249M302 249L392 41M302 249L392 93M302 249L392 145M302 249L392 197M302 249L392 249M392 41L482 145M392 93L482 145M392 145L482 145M392 197L482 145M392 249L482 145" stroke="#9dbab0" stroke-width="2" fill="none"/>
+  <circle cx="212" cy="46" r="11" fill="#17211f"/><circle cx="212" cy="112" r="11" fill="#17211f"/><circle cx="212" cy="178" r="11" fill="#17211f"/>
+  <circle cx="212" cy="244" r="11" fill="#f47230"/>
+  <circle cx="302" cy="41" r="12" fill="#0a5f4c"/><circle cx="302" cy="93" r="12" fill="#0a5f4c"/><circle cx="302" cy="145" r="12" fill="#0a5f4c"/><circle cx="302" cy="197" r="12" fill="#0a5f4c"/><circle cx="302" cy="249" r="12" fill="#0a5f4c"/><circle cx="392" cy="41" r="12" fill="#0a5f4c"/><circle cx="392" cy="93" r="12" fill="#0a5f4c"/><circle cx="392" cy="145" r="12" fill="#0a5f4c"/><circle cx="392" cy="197" r="12" fill="#0a5f4c"/><circle cx="392" cy="249" r="12" fill="#0a5f4c"/>
+  <circle cx="482" cy="145" r="16" fill="#0a5f4c"/>
+  <path d="M508 145H546M536 135L547 145L536 155" stroke="#17211f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="566" y="121" width="168" height="48" rx="8" fill="#f47230"/>
+  <path d="M698 145L706 153L720 136" stroke="#17211f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="25" font-weight="600" fill="#17211f">
+    <g text-anchor="end"><text x="190" y="55">Battery</text><text x="190" y="121">Driving time</text><text x="190" y="187">Route ahead</text><text x="190" y="253">Action</text></g>
+    <text x="582" y="90" fill="#56645f">Drive</text><text x="582" y="154">Charge</text><text x="582" y="218" fill="#56645f">Rest</text>
+  </g>
+</svg>

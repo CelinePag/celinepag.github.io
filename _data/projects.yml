@@ -13,6 +13,33 @@
 #               give it a colour in assets/css/main.css.
 # A link labelled "Code" is also shown on the card.
 
+- title: "Teaching neural networks to plan a truck driver's day"
+  id: learning-to-plan
+  selected: true
+  card_title: "Fast planning with neural networks"
+  card_image: /assets/img/learning-to-plan-card.svg
+  summary: >-
+    Neural networks that learn from an optimizer when an electric truck should charge and its driver
+    rest. They decide in about a second instead of over a minute, with plans just as good.
+  keywords: ["Machine learning", "Imitation learning", "Simulation"]
+  languages:
+    - {name: Python, share: 98}
+    - {name: Bash, share: 2}
+  problem: >-
+    An optimizer can decide when an electric truck should charge and when its driver should rest,
+    but each decision takes it more than a minute. That is too slow to use on the road.
+  approach: >-
+    I trained neural networks on the optimizer's own evaluation of every possible action. A filter
+    blocks the actions that risk breaking the driving-time rules. When the networks hesitate, the
+    best options are simulated to the end of the route, and the networks then learn from these
+    simulations. The paper is under review.
+  result: >-
+    Decisions take about a second instead of more than a minute, with plans just as good as the
+    optimizer's.
+  tools: ["Python, PyTorch", "Pyomo, Gurobi", "Discrete-event simulation"]
+  links:
+    - {label: "Code", url: "https://github.com/CelinePag/Learning-Rollout-Electric-Truck-Driver"}
+
 - title: "Where to build charging stations for electric trucks"
   id: charging-stations
   selected: true
@@ -30,9 +57,10 @@
     Charging operators have to decide where and when to build truck chargers without knowing
     how many electric trucks will come, or how much power the grid will be able to deliver.
   approach: >-
-    I formulated a nationwide investment model for Norway, using real candidate sites from a
-    charging operator. A decomposition method solves cases that are too large for the direct
-    formulation.
+    I combined the road network from OpenStreetMap, elevation data to estimate the energy trucks
+    use, and the flows of the national freight model. From this, I formulated a nationwide
+    investment model, with real candidate sites from a charging operator. A decomposition method
+    solves cases that are too large for the direct formulation.
   result: >-
     A small core of stations is worth building in every scenario, and extra budget quickly
     brings less benefit. Grid capacity is the main bottleneck.
@@ -57,7 +85,7 @@
   summary: >-
     When a driver should charge, rest and drive if travel times are uncertain. Re-planning at
     every stop comes within 2–5% of perfect hindsight.
-  keywords: ["Simulation", "Optimization", "Machine learning"]
+  keywords: ["Simulation", "Optimization", "Scheduling"]
   languages:
     - {name: Python, share: 98}
     - {name: Bash, share: 2}
@@ -67,8 +95,7 @@
   approach: >-
     I built a simulator of multi-day routes under the EU driving-time rules and used it to test
     planning strategies, from simple rules of thumb to optimization that revises the plan on the
-    way. I am now training neural networks to imitate the optimization, which is too slow for
-    real-time use.
+    way.
   result: >-
     Plans based on average travel times failed in almost all runs. Re-planning at every stop came
     within 2–5% of a plan made with perfect hindsight. Charger power matters more than the number
@@ -82,11 +109,10 @@
       A schedule for a 950 km route with three customers. The truck charges while the driver takes
       a break. SOC is the battery level, and HoS the driving time counted by the EU rules. Figure
       from the preprint.
-  tools: ["Python, PyTorch", "Pyomo, Gurobi", "Discrete-event simulation"]
+  tools: ["Python", "Pyomo, Gurobi", "Discrete-event simulation"]
   links:
     - {label: "Preprint", url: "https://arxiv.org/abs/2612.18310"}
     - {label: "Code", url: "https://github.com/CelinePag/Scheduling-Electric-Truck-Driver"}
-    - {label: "Code for the neural networks", url: "https://github.com/CelinePag/Learning-Rollout-Electric-Truck-Driver"}
 
 - title: "Planning the energy system for an uncertain future"
   id: long-term-uncertainty
@@ -94,7 +120,7 @@
   card_title: "Long-term uncertainty in energy"
   card_image: /assets/img/long-term-uncertainty-card.webp
   summary: >-
-    Condenses 64 possible futures of the Norwegian energy system into 5–20 representative ones,
+    Condenses 64 possible futures of the Norwegian energy system into 5 to 20 representative ones,
     with near-identical decisions.
   keywords: ["Stochastic programming", "Scenario reduction", "Clustering"]
   languages:

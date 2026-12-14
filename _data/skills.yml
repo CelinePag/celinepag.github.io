@@ -2,14 +2,16 @@
 
 - group: Programming
   items: ["Python (pandas, NumPy, scikit-learn, PyTorch, Pyomo)", "Julia", "SQL", "R", "Matlab", "GAMS", "VBA", "Django", "Git"]
+- group: Machine learning and statistics
+  items: ["Neural networks", "gradient-boosted trees and other ensemble methods", "SVMs", "clustering", "PCA", "imitation and reinforcement learning", "model selection and validation"]
+- group: Data
+  items: ["Combining and checking data from different sources", "feature engineering", "geospatial data (QGIS, OpenStreetMap, elevation)", "interactive charts and maps (Plotly, Mapbox)"]
 - group: Optimization
   items: ["Mixed-integer programming", "stochastic and robust optimization", "decomposition (Benders, integer L-shaped)", "scenario reduction", "facility location", "scheduling"]
-- group: Machine learning
-  items: ["Neural networks", "gradient-boosted trees", "imitation and reinforcement learning", "clustering", "model selection and validation"]
 - group: Simulation
   items: ["Monte-Carlo and discrete-event simulation", "sensitivity analysis", "uncertainty quantification"]
 - group: Software
-  items: ["Gurobi", "HiGHS", "TIMES (VEDA)", "QGIS", "SUMO", "Revit (Dynamo)"]
+  items: ["Gurobi", "HiGHS", "TIMES (VEDA)", "SUMO", "Revit (Dynamo)"]
 - group: Domain knowledge
   items: ["Freight transport", "electric trucks and charging", "EU driving-time rules", "energy system modelling", "tunnelling logistics", "public tendering"]
 - group: Languages

@@ -23,6 +23,7 @@
       {% if page.url == '/' %}<h1 class="name">{{ site.title }}</h1>{% else %}<p class="name"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>{% endif %}
       {% if profile.photo %}<img class="photo" src="{{ profile.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="220" height="220">{% else %}<div class="photo" aria-hidden="true">{{ profile.initials }}</div>{% endif %}
       <p class="headline">{{ profile.headline }}</p>
+      {% if profile.position %}<p class="position">{{ profile.position }}</p>{% endif %}
       <p>{{ profile.pitch }}</p>
       {% if profile.availability %}<p class="availability">{{ profile.availability }}</p>{% endif %}
       <ul class="buttons">
