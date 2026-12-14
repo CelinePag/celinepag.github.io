@@ -16,6 +16,7 @@
   takeaway: "With the charging network the EU targets for 2030, long routes take about 10% longer with an electric truck than with diesel. More powerful chargers bring that below 5%."
   links:
     - {label: "arXiv", url: "https://arxiv.org/abs/2612.18310"}
+    - {label: "Code", url: "https://github.com/CelinePag/Scheduling-Electric-Truck-Driver"}
 
 - title: "Charging station location planning for electric trucks under demand and grid uncertainty"
   authors: "C. Pagnier, T. G. Holen, T. H. de Lange, P. Levin, S. J. S. Bakker, P. Schütz"
@@ -40,6 +41,8 @@
   year: "Submitted"
   type: preprint
   takeaway: "A few well-chosen scenarios lead to nearly the same energy investments as the full set of 64, in much less computation time."
+  links:
+    - {label: "Code", url: "https://github.com/CelinePag/TIMES_scenario_generation"}
 
 - title: "Low-Carbon Transition of Norwegian Transport Sectors"
   authors: "FME NTRANS – Norwegian Centre for Energy Transition Strategies (C. Pagnier, contributing author)"

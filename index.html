@@ -10,21 +10,25 @@ publication_groups:
 {% assign profile = site.data.profile %}
 <section id="projects">
   <div class="section-head">
-    <h2>Recent projects</h2>
+    <h2>Selected projects</h2>
     <a href="{{ '/projects/' | relative_url }}">All projects</a>
   </div>
-  <div class="cards">
-    {% assign recent = site.data.projects | where: "recent", true %}
-    {% for project in recent %}
+  <div class="cards-frame"><div class="cards">
+    {% assign selected = site.data.projects | where: "selected", true %}
+    {% for project in selected %}
+    {% assign code = project.links | where: "label", "Code" | first %}
     <article class="card">
       {% if project.card_image %}<img src="{{ project.card_image | relative_url }}" alt="" width="760" height="290">{% endif %}
       <h3><a href="{{ '/projects/' | relative_url }}#{{ project.id }}">{{ project.card_title }}</a></h3>
       <p>{{ project.summary }}</p>
-      <ul class="keywords">{% for keyword in project.keywords %}<li>{{ keyword }}</li>{% endfor %}</ul>
+      <div class="keywords">
+        <ul>{% for keyword in project.keywords %}<li>{{ keyword }}</li>{% endfor %}</ul>
+        {% if code %}<a href="{{ code.url }}" aria-label="Code of {{ project.card_title }} on GitHub">Code on GitHub</a>{% endif %}
+      </div>
       {% if project.languages %}{% include language-pie.html languages=project.languages %}{% endif %}
     </article>
     {% endfor %}
-  </div>
+  </div></div>
 </section>
 
 <section id="experience">

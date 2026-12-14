@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290">
+  <rect width="760" height="290" fill="#e6efec"/>
+  <!-- Mountains -->
+  <path d="M0 190 L0 92 L70 40 L128 96 L176 62 L262 150 L330 112 L408 190 Z" fill="#c3d5cf"/>
+  <path d="M70 40 L96 65 L78 72 L66 62 L48 74 L42 61 Z" fill="#ffffff"/>
+  <!-- Ground -->
+  <rect y="190" width="760" height="100" fill="#f6f9f8"/>
+  <path d="M0 190 H760" stroke="#0a5f4c" stroke-width="4"/>
+
+  <!-- Tunnel -->
+  <path d="M56 190 V160 A44 44 0 0 1 144 160 V190 Z" fill="#7c918a"/>
+  <path d="M68 190 V160 A32 32 0 0 1 132 160 V190 Z" fill="#17211f"/>
+
+  <!-- Storage -->
+  <path d="M218 190 L266 128 Q280 114 294 128 L342 190 Z" fill="#b08a5b"/>
+  <path d="M266 128 Q280 114 294 128 L306 144 L288 138 L274 150 L258 138 Z" fill="#c9a677"/>
+
+  <!-- Processing plant -->
+  <path d="M424 190 V140 H448 V118 H476 V190 Z" fill="#0a5f4c"/>
+  <path d="M476 190 V150 H520 V190 Z" fill="#2f7f6c"/>
+  <path d="M398 188 L450 122" stroke="#17211f" stroke-width="6" stroke-linecap="round"/>
+  <rect x="486" y="160" width="10" height="10" fill="#e6efec"/>
+  <rect x="502" y="160" width="10" height="10" fill="#e6efec"/>
+
+  <!-- Rail wagons -->
+  <path d="M590 152 H652 L644 180 H598 Z M660 152 H722 L714 180 H668 Z" fill="#f47230"/>
+  <path d="M598 152 Q621 134 644 152 Z M668 152 Q691 134 714 152 Z" fill="#b08a5b"/>
+  <path d="M644 174 H668" stroke="#17211f" stroke-width="4"/>
+  <g fill="#17211f"><circle cx="608" cy="183" r="6"/><circle cx="634" cy="183" r="6"/><circle cx="678" cy="183" r="6"/><circle cx="704" cy="183" r="6"/></g>
+
+  <!-- The four sites, linked -->
+  <path d="M100 222 H656" stroke="#0a5f4c" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g fill="#f6f9f8" stroke="#0a5f4c" stroke-width="4"><circle cx="100" cy="222" r="8"/><circle cx="280" cy="222" r="8"/><circle cx="460" cy="222" r="8"/><circle cx="656" cy="222" r="8"/></g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif" font-size="25" font-weight="600" fill="#17211f" text-anchor="middle">
+    <text x="100" y="264">Excavation</text>
+    <text x="280" y="264">Storage</text>
+    <text x="460" y="264">Processing</text>
+    <text x="656" y="264">Rail</text>
+  </g>
+</svg>

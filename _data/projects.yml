@@ -2,23 +2,25 @@
 # Optional there: `points` (a bullet list), `result`, `links` and `figure`.
 # A figure needs its width and height in pixels, so that the page does not jump while loading.
 #
-# recent: true also gives the project a card on the home page, which uses:
+# selected: true also gives the project a card on the home page, which uses:
 #   card_title  a short title
-#   card_image  a banner, 760 x 290 px
+#   card_image  a banner, 760 x 290 px. If it is taller, only the bottom is shown, except on a
+#               wide card (the last one, when the number of cards is odd)
 #   summary     one or two sentences
 #   keywords    three or four
-#   languages   share of the code in %, largest first. The shares must add up to 100.
-#               Colours exist for Python, Julia, Bash, JS, CSS and HTML. To add a language,
+#   languages   optional. Share of the code in %, largest first. The shares must add up to 100.
+#               Colours exist for Python, Julia, Bash, JS, CSS, HTML and VBA. To add a language,
 #               give it a colour in assets/css/main.css.
+# A link labelled "Code" is also shown on the card.
 
 - title: "Where to build charging stations for electric trucks"
   id: charging-stations
-  recent: true
+  selected: true
   card_title: "Charging station location"
   card_image: /assets/img/charging-stations-card.webp
   summary: >-
-    Where and when to build truck chargers across Norway, when future demand and grid capacity
-    are uncertain.
+    Where and when to build truck chargers across Norway, with uncertain demand and grid capacity.
+    A small core of stations is worth building in every scenario.
   keywords: ["Stochastic programming", "Decomposition", "Facility location"]
   languages:
     - {name: Julia, share: 80}
@@ -49,7 +51,7 @@
 
 - title: "Planning the day of an electric truck driver"
   id: electric-truck-driver
-  recent: true
+  selected: true
   card_title: "Electric truck driver scheduling"
   card_image: /assets/img/electric-truck-driver-card.webp
   summary: >-
@@ -83,10 +85,12 @@
   tools: ["Python, PyTorch", "Pyomo, Gurobi", "Discrete-event simulation"]
   links:
     - {label: "Preprint", url: "https://arxiv.org/abs/2612.18310"}
+    - {label: "Code", url: "https://github.com/CelinePag/Scheduling-Electric-Truck-Driver"}
+    - {label: "Code for the neural networks", url: "https://github.com/CelinePag/Learning-Rollout-Electric-Truck-Driver"}
 
 - title: "Planning the energy system for an uncertain future"
   id: long-term-uncertainty
-  recent: true
+  selected: true
   card_title: "Long-term uncertainty in energy"
   card_image: /assets/img/long-term-uncertainty-card.webp
   summary: >-
@@ -112,6 +116,8 @@
       The idea with four scenarios. On the left, the plan accounts for all of them. On the right,
       similar scenarios are grouped and one of each group is kept.
   tools: ["Python, Pyomo", "TIMES (VEDA), GAMS"]
+  links:
+    - {label: "Code", url: "https://github.com/CelinePag/TIMES_scenario_generation"}
 
 - title: "Linking national transport and energy models"
   id: transport-and-energy
@@ -131,6 +137,16 @@
 
 - title: "Managing 20 million tonnes of tunnel rock"
   id: tunnel-rock
+  selected: true
+  card_title: "Tunnel rock logistics"
+  card_image: /assets/img/tunnel-rock-card.svg
+  summary: >-
+    For the Lyon–Turin base tunnel, I simulated the flows of about 20 million tonnes of rock at
+    BG ingénieurs conseils. The results were used to size the processing plants.
+  keywords: ["Monte-Carlo simulation", "Logistics", "Risk analysis"]
+  languages:    # estimated
+    - {name: Python, share: 95}
+    - {name: VBA, share: 5}
   problem: >-
     Excavating the Lyon–Turin base tunnel means moving about 20 million tonnes of material. If the
     storage areas fill up, excavation has to stop.
@@ -142,11 +158,11 @@
   result: >-
     The results were used to size the material processing plants. The method was published in the
     journal Travaux and was a finalist for the Jean Goguel prize in 2022.
-  tools: ["Python", "Monte-Carlo simulation"]
+  tools: ["Python, VBA", "Monte-Carlo simulation"]
 
 - title: "Dahu Trails, a web app for outdoor activities"
   id: dahu-trails
-  recent: true
+  selected: true
   card_title: "Dahu Trails"
   card_image: /assets/img/dahu-trails-card.webp
   summary: >-

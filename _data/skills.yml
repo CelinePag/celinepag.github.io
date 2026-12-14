@@ -1,13 +1,13 @@
 # Use the words that appear in the job ads you are answering.
 
+- group: Programming
+  items: ["Python (pandas, NumPy, scikit-learn, PyTorch, Pyomo)", "Julia", "SQL", "R", "Matlab", "GAMS", "VBA", "Django", "Git"]
 - group: Optimization
   items: ["Mixed-integer programming", "stochastic and robust optimization", "decomposition (Benders, integer L-shaped)", "scenario reduction", "facility location", "scheduling"]
 - group: Machine learning
   items: ["Neural networks", "gradient-boosted trees", "imitation and reinforcement learning", "clustering", "model selection and validation"]
 - group: Simulation
   items: ["Monte-Carlo and discrete-event simulation", "sensitivity analysis", "uncertainty quantification"]
-- group: Programming
-  items: ["Python (pandas, NumPy, scikit-learn, PyTorch, Pyomo)", "Julia", "SQL", "R", "Matlab", "GAMS", "VBA", "Django", "Git"]
 - group: Software
   items: ["Gurobi", "HiGHS", "TIMES (VEDA)", "QGIS", "SUMO", "Revit (Dynamo)"]
 - group: Domain knowledge

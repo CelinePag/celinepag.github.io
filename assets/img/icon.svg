@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0a5f4c"/>
+  <!-- C and P drawn as paths, so they look the same without any font -->
+  <g fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 22.5 A11.5 13 0 1 0 28 41.5"/>
+    <path d="M38 46 V18 H45 A8 8 0 0 1 45 34 H38"/>
+  </g>
+</svg>
