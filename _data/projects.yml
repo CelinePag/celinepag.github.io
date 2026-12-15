@@ -198,6 +198,45 @@
     journal Travaux and was a finalist for the Jean Goguel prize in 2022.
   tools: ["Python, VBA", "pandas, NumPy", "Monte-Carlo simulation"]
 
+- title: "Forecasting autumn colours in the French Alps"
+  id: automne
+  selected: true
+  card_title: "Autumn colour forecast"
+  card_image: /assets/img/automne-card.webp
+  summary: >-
+    A website that forecasts each evening when the forests of the French Alps turn gold, orange
+    and red, from satellite images and the weather. First season online: autumn 2027.
+  keywords: ["Remote sensing", "Forecasting", "Geospatial data"]
+  card_tools: ["GeoPandas", "rasterio", "SciPy", "MapLibre GL JS"]
+  languages:
+    - {name: Python, share: 84}
+    - {name: HTML, share: 8}
+    - {name: JS, share: 7}
+    - {name: CSS, share: 1}
+  problem: >-
+    A personal project. In the Alps, forests change colour at a different time in each place and
+    each year, and the best colours last only a week or two. I wanted a map that shows, every
+    evening of the autumn, where to go.
+  approach: >-
+    From the Sentinel-2 satellite images of 2018–2026, I estimated the usual date of the change for
+    every 40 m patch of forest in Hautes-Alpes and Isère, about 400,000 ha, and checked it against
+    trees observed by volunteers and two webcams. Each evening, the forecast starts from this date
+    and corrects it with the weather so far and the latest images. A zoomable map in English and
+    French shows the stage of every forest, its best days and how sure the forecast is.
+  result: >-
+    Replayed on the autumns 2018–2026 with only what was known each day, the forecast beat the
+    usual date at every lead time. In the last week before the date, its mean error is 2.6 days
+    for larch and 3.4 days for broadleaf forest. The site goes online for autumn 2027.
+  figure:
+    src: /assets/img/automne.webp
+    width: 1484
+    height: 950
+    alt: "Map of the forests around Grenoble, coloured by their autumn stage, with the details of one forest and the area in each stage."
+    caption: >-
+      The website, replaying the evening of 21 October 2026 around Grenoble. Each forest is
+      coloured by its stage, and a click on a forest gives its best days.
+  tools: ["Python, GeoPandas, rasterio", "Sentinel-2 images", "JavaScript, MapLibre GL JS"]
+
 - title: "Dahu Trails, a web app for outdoor activities"
   id: dahu-trails
   selected: true
