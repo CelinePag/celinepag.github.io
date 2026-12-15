@@ -29,8 +29,7 @@
     - {name: Bash, share: 2}
   problem: >-
     An optimizer can decide when an electric truck should charge and when its driver should rest.
-    But each decision takes it 77 seconds on average, and up to 18 minutes, which is too slow to
-    use on the road.
+    But decision takes up to 18 minutes, which is too slow to use on the road.
   approach: >-
     I trained three neural networks on 56,000 decisions of the optimizer. They predict how good an
     action is, whether it is feasible, and how long to charge. A rule-based filter blocks the
@@ -215,26 +214,26 @@
     - {name: CSS, share: 1}
   problem: >-
     A personal project. In the Alps, forests change colour at a different time in each place and
-    each year, and the best colours last only a week or two. I wanted a map that shows, every
-    evening of the autumn, where to go.
+    each year, and the best colours last only a week or two. I wanted a map that shows where and when to go
+    for the best autumn colours.
   approach: >-
     From the Sentinel-2 satellite images of 2018–2026, I estimated the usual date of the change for
     every 40 m patch of forest in Hautes-Alpes and Isère, about 400,000 ha, and checked it against
     trees observed by volunteers and two webcams. Each evening, the forecast starts from this date
-    and corrects it with the weather so far and the latest images. A zoomable map in English and
-    French shows the stage of every forest, its best days and how sure the forecast is.
+    and corrects it with the weather so far and the latest images. A map
+    shows the stage of every forest, its best days and how sure the forecast is.
   result: >-
     Replayed on the autumns 2018–2026 with only what was known each day, the forecast beat the
     usual date at every lead time. In the last week before the date, its mean error is 2.6 days
-    for larch and 3.4 days for broadleaf forest. The site goes online for autumn 2027.
+    for larch and 3.4 days for broadleaf forest.
   figure:
     src: /assets/img/automne.webp
-    width: 1484
-    height: 950
-    alt: "Map of the forests around Grenoble, coloured by their autumn stage, with the details of one forest and the area in each stage."
+    width: 1500
+    height: 900
+    alt: "The website: forests around Grenoble on a grey shaded relief, coloured green, yellow, orange and red by their autumn stage, beside a panel with the date and the area in each stage."
     caption: >-
       The website, replaying the evening of 21 October 2026 around Grenoble. Each forest is
-      coloured by its stage, and a click on a forest gives its best days.
+      coloured by its stage, from green to red at peak colour. A click on a forest gives its best days.
   tools: ["Python, GeoPandas, rasterio", "Sentinel-2 images", "JavaScript, MapLibre GL JS"]
 
 - title: "Dahu Trails, a web app for outdoor activities"
@@ -262,9 +261,7 @@
     - "Poster maker: turns tracks into a map to print."
   approach: >-
     I designed and developed it, from the database to the interface. It imports activities from the
-    Strava API with live progress, simplifies tracks on the server so that the map loads quickly,
-    and uses edit locks and version checks so that two people cannot overwrite each other's work.
-    The app runs in production, and using it requires an account. Its code is private.
+    Strava API with live progress. The app runs in production, and using it requires an account. Its code is private.
   figure:
     src: /assets/img/dahu-trails.webp
     width: 484
